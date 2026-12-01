@@ -1,5 +1,5 @@
 """
-PathSigGUI.py
+PathSig2GUI.py
 
 """
 import os
@@ -12,7 +12,7 @@ import NumberCruncher
 from libraries.StyleSheetLoader import load_stylesheet
 # import libraries.Tool_Box as ToolBox
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 __author__ = "Dennis A. Simpson"
 __copyright__ = "Copyright 2027, University of North Carolina at Chapel Hill"
 __email__ = "dennis@email.unc.edu"
@@ -131,8 +131,8 @@ class MainWindow(QtWidgets.QMainWindow):
 
         channel_layout.addWidget(self.fam_label, 0, 0); channel_layout.addWidget(self.fam_label_edit, 0, 1)
         channel_layout.addWidget(self.hex_label, 1, 0); channel_layout.addWidget(self.hex_label_edit, 1, 1)
-        channel_layout.addWidget(self.cy5_label, 0, 2); channel_layout.addWidget(self.cy5_label_edit, 1, 3)
-        channel_layout.addWidget(self.cy55_label, 1, 2); channel_layout.addWidget(self.cy55_label_edit, 0, 3)
+        channel_layout.addWidget(self.cy5_label, 0, 2); channel_layout.addWidget(self.cy5_label_edit, 0, 3)
+        channel_layout.addWidget(self.cy55_label, 1, 2); channel_layout.addWidget(self.cy55_label_edit, 1, 3)
         channel_layout.addWidget(self.rox_label, 0, 4); channel_layout.addWidget(self.rox_label_edit, 0, 5)
         channel_layout.addWidget(self.atto590_label, 1, 4); channel_layout.addWidget(self.atto590_label_edit, 1, 5)
 

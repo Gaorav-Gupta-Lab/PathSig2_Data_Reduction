@@ -56,14 +56,17 @@ class DataProcessing:
 
             well = row[0]
 
-            if row[1] != "No Template" and row[2] == "PathSig2":
+            if row[1] != "No Template":
                 # Strip off the last two characters of the sample name.  This removes the sample duplication designation.
                 sample = (row[1][:-2])
-            elif row[1] == "No Template" and row[2] == "PathSig2":
+            elif row[1] == "No Template":
                 sample = "No Template"
 
             # Get copies per uL from data.
-            copies = float(row[6])
+            try:
+                copies = float(row[6])
+            except ValueError:
+                copies = ""
             channel_label = row[5]
             if channel_label == self.fam_label:
                 fam_copies = copies
@@ -82,8 +85,6 @@ class DataProcessing:
             channel_dye = row[17]
             if self.normalization_channel == channel_dye:
                 normalcontrol_data = copies
-            else:
-                return "Warning: No normal control defined.", self.critical_error_color
 
             # Normalize data to the normal control.  It is possible that one or more of the values are not defined.
             # If that is the case, set the normalized value to an empty string.
@@ -128,6 +129,7 @@ class DataProcessing:
 
         # Make sure data is sorted by sample name.
         sorted_raw_data_dict = dict(sorted(raw_data_dict.items(), key=lambda item: (int(item[0][1:]), item[0][0])))
+
         for well in sorted_raw_data_dict:
             sample_name = raw_data_dict[well][0][0]
             normalized_values = raw_data_dict[well][1]
@@ -167,6 +169,7 @@ class DataProcessing:
         grouped = plotting_df.groupby(["Sample", "Target"], sort=False, as_index=False).agg(
             average_data=('Data', 'mean'), sem_data=('Data', 'sem')
         )
+
         targets = grouped["Target"].unique()
         if len(targets) == 0:
             return "No data available to plot", self.warning_color
@@ -228,5 +231,3 @@ class DataProcessing:
             fig.savefig(output_filepath, dpi=600, bbox_inches="tight")
             plt.show()
             plt.close(fig)
-
-            return None

@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c773793f-5c11-48b2-aa05-3ed491aa8849" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/PathSigGUI.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/PathSig2_Data_Reduction.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/PathSig2_Data_Reduction.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Tool_Box.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/NumberCruncher.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_plot.py" beforeDir="false" afterPath="$PROJECT_DIR$/test_plot.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="3.015544345492024E-22" />
+      <entry key="MS500" value="5.2022429532392345E-5" />
+      <entry key="S2" value="0.12341219851088897" />
+      <entry key="S5" value="0.6952047065213601" />
+      <entry key="S10" value="1.4485889507423328" />
+      <entry key="S30" value="2.7343619850824785" />
+      <entry key="S60" value="3.290320522091539" />
+      <entry key="M2" value="3.7487241546225816" />
+      <entry key="M5" value="6.1202262638414435" />
+      <entry key="M10" value="10.8652874252376" />
+      <entry key="M15" value="14.62141248609378" />
+      <entry key="M30" value="21.604094395516096" />
+      <entry key="H1" value="27.646302863146616" />
+      <entry key="H2" value="32.72309745419253" />
+      <entry key="H4" value="52.32484811142249" />
+      <entry key="D1" value="348.60802639530027" />
+      <entry key="W1" value="579.4431568049952" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000000001072779" />
+      <entry key="S2" value="1.0057230502914505" />
+      <entry key="S5" value="1.1267800810035355" />
+      <entry key="S10" value="1.356061948181437" />
+      <entry key="S30" value="1.7126103896745808" />
+      <entry key="S60" value="1.9275747927612792" />
+      <entry key="M2" value="2.3914447354685304" />
+      <entry key="M5" value="3.3781935406795904" />
+      <entry key="M10" value="4.064506236821172" />
+      <entry key="M15" value="4.411486729290963" />
+      <entry key="M30" value="4.944502091810904" />
+      <entry key="H1" value="5.368514157328759" />
+      <entry key="H2" value="5.819963625684624" />
+      <entry key="H4" value="8.43698365049909" />
+      <entry key="D1" value="44.17668286931068" />
+      <entry key="W1" value="75.85993145417203" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="9.185007815187404E-10" />
+      <entry key="MS500" value="0.015590099308896944" />
+      <entry key="S2" value="0.44062422038793647" />
+      <entry key="S5" value="1.3392202555638202" />
+      <entry key="S10" value="2.4375876501519227" />
+      <entry key="S30" value="4.258960219428472" />
+      <entry key="S60" value="5.107873621421484" />
+      <entry key="M2" value="6.073889978049373" />
+      <entry key="M5" value="9.46073909349812" />
+      <entry key="M10" value="14.903016271594936" />
+      <entry key="M15" value="19.010406751633024" />
+      <entry key="M30" value="26.532551785550805" />
+      <entry key="H1" value="33.00458335175666" />
+      <entry key="H2" value="38.53703189995929" />
+      <entry key="H4" value="60.7575162802189" />
+      <entry key="D1" value="392.7812080233618" />
+      <entry key="W1" value="655.3022467552123" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="3MKxivLpDZ2rQ5JieipyKZlavk1" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.NumberCruncher.executor": "Run",
+    "Python.PathSigGUI.executor": "Run",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyAllInterpretersConfigurable"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-PY-263.7307.329" />
+        <option value="bundled-python-sdk-9e1d95ea72ba-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.329" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c773793f-5c11-48b2-aa05-3ed491aa8849" name="Changes" comment="" />
+      <created>1795113192149</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795113192149</updated>
+      <workItem from="1795113193974" duration="20786000" />
+      <workItem from="1795284730634" duration="1812000" />
+      <workItem from="1795286578298" duration="886000" />
+      <workItem from="1795287500441" duration="26849000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/PathSig2_Data_Reduction$PathSigGUI.coverage" NAME="PathSigGUI Coverage Results" MODIFIED="1795368944379" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PathSig2_Data_Reduction$main.coverage" NAME="main Coverage Results" MODIFIED="1795296712273" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PathSig2_Data_Reduction$NumberCruncher.coverage" NAME="NumberCruncher Coverage Results" MODIFIED="1795319771802" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
